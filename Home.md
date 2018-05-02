@@ -1,4 +1,4 @@
-### [our-project](our-project/0-overview)  
+### [our-project](our-project/0-overview.md)  
 ```  
 0.0│                                                                                  
    │                                                                                  
