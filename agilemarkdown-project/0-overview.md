@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-02 11:31 AM  
+Modified: 2018-05-02 11:43 AM  
 
 ### Flying
 ```
@@ -15,16 +15,15 @@ Modified: 2018-05-02 11:31 AM
  User       | Title                            | Points
 -------------------------------------------------------
  falconandy | overview page needs unique names |      1
+ falconandy | smart-automerge                  | 
 -------------------------------------------------------
 ```
 
 ### Hangar
 ```
---------------------------------------
- User       | Title           | Points
---------------------------------------
- falconandy | smart-automerge | 
---------------------------------------
+----------------------
+ User | Title | Points
+----------------------
 ```
 
 ### Landed
