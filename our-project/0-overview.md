@@ -1,6 +1,6 @@
 Title: our-project  
 Created: 2018-05-01 02:02 PM  
-Modified: 2018-05-02 10:21 AM  
+Modified: 2018-05-02 10:24 AM  
 
 ### Flying
 ```
@@ -20,8 +20,6 @@ Modified: 2018-05-02 10:21 AM
 ```
 ----------------------
  User | Title | Points
-----------------------
-      | test  | 
 ----------------------
 ```
 
