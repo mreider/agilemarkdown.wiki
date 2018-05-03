@@ -20,3 +20,5 @@ We could follow the same patterns that you can see here, in this story.
 - Then there should be two subheadings (two #'s) separated by a line break each.
   - Problem statement
   - Possible solution
+  - Comments
+  - Attachments
