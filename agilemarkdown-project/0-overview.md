@@ -1,13 +1,11 @@
-Created: 2018-05-03 02:57 PM  
-Modified: 2018-05-03 02:57 PM  
+Created: 2018-05-03 03:07 PM  
+Modified: 2018-05-03 03:07 PM  
 
 ### Flying
 ```
--------------------------------------------------------
- User       | Title                            | Points
--------------------------------------------------------
- falconandy | overview page needs unique names |      1
--------------------------------------------------------
+----------------------
+ User | Title | Points
+----------------------
 ```
 
 ### Gate
@@ -25,7 +23,6 @@ Modified: 2018-05-03 02:57 PM
 ---------------------------------------------------------
  User       | Title                              | Points
 ---------------------------------------------------------
-            | my-new-thing                       | 
  falconandy | decrease weeks for points graph    | 
  falconandy | pivotal-tracker-import             | 
  falconandy | put some placeholders in the story | 
@@ -36,7 +33,9 @@ Modified: 2018-05-03 02:57 PM
 
 ### Landed
 ```
-----------------------
- User | Title | Points
-----------------------
+-------------------------------------------------------
+ User       | Title                            | Points
+-------------------------------------------------------
+ falconandy | overview page needs unique names |      1
+-------------------------------------------------------
 ```
