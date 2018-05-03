@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-02 05:00 PM  
+Modified: 2018-05-02 06:04 PM  
 
 ### Flying
 ```
@@ -21,14 +21,15 @@ Modified: 2018-05-02 05:00 PM
 
 ### Hangar
 ```
----------------------------------------------
- User       | Title                  | Points
----------------------------------------------
-            | my-new-thing           | 
- falconandy | pivotal-tracker-import | 
- falconandy | support_attachments    | 
- falconandy | tag-stories            | 
----------------------------------------------
+------------------------------------------------------
+ User       | Title                           | Points
+------------------------------------------------------
+            | my-new-thing                    | 
+ falconandy | decrease weeks for points graph | 
+ falconandy | pivotal-tracker-import          | 
+ falconandy | support_attachments             | 
+ falconandy | tag-stories                     | 
+------------------------------------------------------
 ```
 
 ### Landed
