@@ -2,7 +2,7 @@ Title: prioritize_stories
 Created: 2018-05-02 11:44 AM  
 Modified: 2018-05-02 11:44 AM  
 Author: mreider  
-Status: Gate  
+Status: gate  
 Assigned: falconandy
 Estimate: 3
 
