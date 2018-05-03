@@ -1,4 +1,4 @@
-### [agilemarkdown-project](0-overview)  
+### [agilemarkdown-project](0index-0001)  
 ```  
 0.0│                                                                                  
    │                                                                                  
@@ -30,7 +30,7 @@ Status: flying
  falconandy | overview page needs unique names |      1   
 --------------------------------------------------------  
 ```  
-### [our-project](0-overview)  
+### [our-project](0index-1111)  
 ```  
 0.0│                                                                                  
    │                                                                                  
@@ -60,7 +60,7 @@ Status: flying
  User | Title | Points   
 -----------------------  
 ```  
-### [your-project](0-overview)  
+### [your-project](0index-2222)  
 ```  
 0.0│                                                                                  
    │                                                                                  
