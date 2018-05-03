@@ -19,3 +19,11 @@ It looks like Gollum, the Github Wiki, does not support duplicate file names in 
 - Perhaps a better idea, since the folder name could be super long, is to throw a unique 4 digit number on the end of the file. So instead of 0-overview, we could name it 0index-4565. Seems like a decent naming convention, and the word index is shorter than overview...
 
 ## Comments
+
+@falconandy it looks like you are still creating the 0-overview page, even though you have a new page.
+
+Also, you are not updating `_Sidebar.md` with the links to these index pages.
+
+Do you think it might be better to name the index pages according to the backlog name, and put them at the root level instead? Then these crazy '0-' names can go away.
+
+## Attachments
