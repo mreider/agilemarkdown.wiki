@@ -1,45 +1,29 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-04 10:58 AM  
+Modified: 2018-05-04 09:58 PM  
 
 ### Flying
-```
-------------------------------------------
- User       | Title              | Points 
-------------------------------------------
- falconandy | prioritize_stories |      3 
-------------------------------------------
-```
+ User | Title | Points 
+---|---|:---:
+ falconandy | [prioritize_stories](prioritize_stories) | 3 
 
 ### Gate
-```
-----------------------------------------------
- User       | Title                  | Points 
-----------------------------------------------
- falconandy | pivotal-tracker-import |  
- falconandy | smart-automerge        |  
-----------------------------------------------
-```
+ User | Title | Points 
+---|---|:---:
+ falconandy | [pivotal-tracker-import](pivotal-tracker-import) |  
+ falconandy | [smart-automerge](smart-automerge) |  
 
 ### Hangar
-```
-----------------------------------------------------------
- User       | Title                              | Points 
-----------------------------------------------------------
- falconandy | decrease weeks for points graph    |  
- falconandy | put some placeholders in the story |  
- falconandy | send comments to users             |  
- falconandy | support_attachments                |  
- falconandy | tag-stories                        |  
- falconandy | there should be a file with users  |  
-----------------------------------------------------------
-```
+ User | Title | Points 
+---|---|:---:
+ falconandy | [decrease weeks for points graph](decrease_weeks_for_points_graph) |  
+ falconandy | [put some placeholders in the story](put_some_placeholders_in_the_story) |  
+ falconandy | [send comments to users](send_comments_to_users) |  
+ falconandy | [support_attachments](support_attachments) |  
+ falconandy | [tag-stories](tag-stories) |  
+ falconandy | [there should be a file with users](there_should_be_a_file_with_users) |  
 
 ### Landed
-```
---------------------------------------------------------
- User       | Title                            | Points 
---------------------------------------------------------
- falconandy | overview page needs unique names |      1 
---------------------------------------------------------
-```
+ User | Title | Points 
+---|---|:---:
+ falconandy | [overview page needs unique names](overview_page_needs_unique_names) | 1 
