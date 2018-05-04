@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-04 11:10 AM  
+Modified: 2018-05-04 11:17 AM  
 
 ### Flying
 ```
@@ -17,7 +17,7 @@ Modified: 2018-05-04 11:10 AM
  User       | Title                  | Points 
 ----------------------------------------------
  falconandy | pivotal-tracker-import |  
- falconandy | smart-automerge        |  
+ falconandy | regenerate overview    |  
 ----------------------------------------------
 ```
 

@@ -1,4 +1,4 @@
-Title: smart-automerge  
+Title: regenerate overview  
 Created: 2018-05-02 10:26 AM  
 Modified: 2018-05-02 11:40 AM  
 Author: mreider  
@@ -15,7 +15,3 @@ Sometimes there are things that are out of sync and force the user to do things 
 ## Potential solution
 
 Don't try and merge changes from the overview page, just regenerate it. This could result in a status change loss, but since there should be one product manager per backlog, and no engineers should change status, it is fine.
-
-## Comments
-
-@falconandy I am not sure how to do this. Suggestions for an easy solution are welcome.
