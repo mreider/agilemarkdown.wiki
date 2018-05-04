@@ -14,4 +14,4 @@ Sometimes there are things that are out of sync and force the user to do things 
 
 ## Potential solution
 
-Don't try and merge changes from the overview page, just regenerate it. This could result in a status change loss, but since there should be one product manager per backlog, and no engineers should change status, it is fine.
+Don't try and merge changes from the overview page, just regenerate it. This could result in a priority order change loss, but since there should be one product manager per backlog, and no engineers should change priority, it is fine.
