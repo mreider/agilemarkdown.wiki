@@ -26,4 +26,7 @@ Also, you are not updating `_Sidebar.md` with the links to these index pages.
 
 Do you think it might be better to name the index pages according to the backlog name, and put them at the root level instead? Then these crazy '0-' names can go away.
 
+@mreider It seems you didn't rebuild the Go program. Is it right?   
+Your suggestion about index page names is better than the current solution, I think. Let's try it! 
+
 ## Attachments
