@@ -28,5 +28,6 @@ Status: flying
  User       | Title                            | Points   
 --------------------------------------------------------  
  falconandy | overview page needs unique names |      1   
+ falconandy | prioritize_stories               |      3   
 --------------------------------------------------------  
 ```

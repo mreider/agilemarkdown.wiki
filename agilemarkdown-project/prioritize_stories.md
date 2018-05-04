@@ -1,10 +1,10 @@
 Title: prioritize_stories  
 Created: 2018-05-02 11:44 AM  
-Modified: 2018-05-02 11:44 AM  
+Modified: 2018-05-04 08:46 PM  
 Author: mreider  
-Status: gate  
-Assigned: falconandy
-Estimate: 3
+Status: flying  
+Assigned: falconandy  
+Estimate: 3  
 
 # Prioritize stories  
 
