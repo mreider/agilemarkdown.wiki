@@ -15,3 +15,5 @@ Stories at the gate, and in the hangar, should be stack ranked, so that the most
 ## Possible solution
 
 When a user changes the order of a story in the overview page, the order should be preserved. Any new story that is moved using change-status should automatically go to the bottom of the list in that section.
+
+When a user types a command from the command line like `am work` or `am change-status` the list of stories will be in the same order as the overview page.

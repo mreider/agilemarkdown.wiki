@@ -2,7 +2,7 @@ Title: pivotal-tracker-import
 Created: 2018-05-02 02:10 PM  
 Modified: 2018-05-02 02:10 PM  
 Author: mreider  
-Status: hangar  
+Status: gate  
 Assigned: falconandy
 Estimate:   
 
@@ -12,7 +12,7 @@ An existing Pivotal Tracker story should be imported into an agilemarkdown proje
 
 ## Potential solution
 
-'am import -t pivotal -f filename.csv'
+'am import filename.csv'
 
 Title-->Title
 
