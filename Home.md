@@ -22,7 +22,11 @@
     -11.0                                                                        0.0  
   
 ```  
-#### Flying  
- User | Title | Points   
----|---|:---:  
- falconandy | [prioritize_stories](prioritize_stories) | 3 
+```  
+Status: flying  
+------------------------------------------  
+ User       | Title              | Points   
+------------------------------------------  
+ falconandy | prioritize_stories |      3   
+------------------------------------------  
+```
