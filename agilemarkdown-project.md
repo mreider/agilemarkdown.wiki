@@ -18,10 +18,10 @@ Modified: 2018-05-07 10:09 PM
 ---|---|:---:
  falconandy | [decrease weeks for points graph](decrease_weeks_for_points_graph) |  
  falconandy | [put some placeholders in the story](put_some_placeholders_in_the_story) |
- falconandy | [tag-stories](tag-stories) |   
  falconandy | [send comments to users](send_comments_to_users) |  
  falconandy | [support_attachments](support_attachments) |  
- falconandy | [there should be a file with users](there_should_be_a_file_with_users) |  
+ falconandy | [there should be a file with users](there_should_be_a_file_with_users) |
+       falconandy | [tag-stories](tag-stories) |    
 
 ### Landed
  User | Title | Points
