@@ -2,57 +2,59 @@ Title: send comments to users
 Created: 2018-05-03 03:32 PM  
 Modified: 2018-05-03 03:32 PM  
 Author: mreider  
-Status: hangar  
+Status: gate  
 Assigned: falconandy
-Estimate:   
+Estimate: 3
 
 # Send comments to users
 
 ## Problem statement
 
-It would be awesome to comment on stories and notify the user that the comment was made.
+There is no way to show users what comments are waiting for their responses.
 
 ## Possible solution
 
-Comments could be made in the comments section of document as follows:
+We could add a comment section to each story, and in the overview page we could show the things that people need to respond to.
 
 ```
-@username I think the problem here is that things are hard.
+
+## Comments
+@falconandy I think the problem here is that things are hard.
 ```
 
-The next time a user does 'am sync' the CLI will look up the user's email in the user.yml file, and send the user a note as follows:
+The next time a user does 'am sync' the comment will list this users with unanswered comments:
 
 ```
-From: no-reply@domain.com
-To: user@email.com
-Subject: [Send comments to users] comment from @mreider
-Body:
+Title: agilemarkdown-project  
+Created: 2018-05-02 10:25 AM  
+Modified: 2018-05-07 01:55 PM
 
-I think the problem here is that things are hard.
-```
+## Clarifications
+User |  Excerpt | Story |
+---|---|---|
+@falconandy | I think the problem... | [pivotal-tracker-import](pivotal-tracker-import) |
 
-This requires a config setting in ~/.am-config
+## Stories
 
-```
-am config-comments
-SMTP server:
-smtp.example.com
-PORT:
-587
-USER:
-username-ggg
-PASSWORD:
-123456
-```
+### Flying
+ User | Title | Points
+---|---|:---:
+ falconandy | [pivotal-tracker-import](pivotal-tracker-import) |  
 
-When an email is sent using `am sync` the file should be updated as follows:
+### Gate
+ User | Title | Points
+---|---|:---:
+ falconandy | [regenerate overview](regenerate_overview) |  
 
 ```
-@username I think the problem here is that things are hard.
-[SENT TIMESTAMP] # Note: don't remove timestamp or you'll get spammed
+
+To close out a comment, you can just put a tab or a space in front of the username
+
+```
+  @username I think the problem here is that things are hard.
 ```
 
-If there is a sent timestamp, the email will not be sent / resent.
+This will take it off the clarifications section - it will nolonger appear there.
 
 ## Comments
 

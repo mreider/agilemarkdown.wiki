@@ -22,3 +22,7 @@ We could follow the same patterns that you can see here, in this story.
   - Possible solution
   - Comments
   - Attachments
+
+## Comments
+
+## Attachments

@@ -2,9 +2,9 @@ Title: regenerate overview
 Created: 2018-05-02 10:26 AM  
 Modified: 2018-05-02 11:40 AM  
 Author: mreider  
-Status: gate  
+Status: flying  
 Assigned: falconandy  
-Estimate:   
+Estimate: 3
 
 # Smart automerge
 

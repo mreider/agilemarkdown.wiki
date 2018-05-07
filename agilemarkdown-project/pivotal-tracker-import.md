@@ -4,7 +4,7 @@ Modified: 2018-05-07 10:08 PM
 Author: mreider  
 Status: flying  
 Assigned: falconandy  
-Estimate:   
+Estimate: 2
 
 # Problem statement
 
