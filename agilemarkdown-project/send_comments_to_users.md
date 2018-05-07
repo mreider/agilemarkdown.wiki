@@ -1,4 +1,4 @@
-Title: send comments to users  
+Title: support for clarification requests
 Created: 2018-05-03 03:32 PM  
 Modified: 2018-05-03 03:32 PM  
 Author: mreider  
@@ -6,7 +6,7 @@ Status: gate
 Assigned: falconandy
 Estimate: 3
 
-# Send comments to users
+# Support for clarification requests
 
 ## Problem statement
 

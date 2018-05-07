@@ -2,9 +2,9 @@ Title: put some placeholders in the story
 Created: 2018-05-02 06:07 PM  
 Modified: 2018-05-02 06:07 PM  
 Author: mreider  
-Status: hangar  
+Status: gate  
 Assigned:  falconandy
-Estimate:   
+Estimate: 1
 
 # Put some placeholders in the story
 

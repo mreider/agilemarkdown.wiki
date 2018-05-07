@@ -2,9 +2,9 @@ Title: decrease weeks for points graph
 Created: 2018-05-02 05:55 PM  
 Modified: 2018-05-02 05:55 PM  
 Author: mreider  
-Status: hangar  
+Status: gate  
 Assigned: falconandy
-Estimate:   
+Estimate:  1
 
 # Problem statement
 

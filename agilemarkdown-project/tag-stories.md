@@ -2,9 +2,9 @@ Title: tag-stories
 Created: 2018-05-02 02:16 PM  
 Modified: 2018-05-07 01:01 PM  
 Author: mreider  
-Status: hangar  
+Status: gate  
 Assigned: falconandy  
-Estimate:   
+Estimate: 3
 
 # Tag stories
 

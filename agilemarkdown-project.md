@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-07 02:56 PM  
+Modified: 2018-05-07 02:59 PM  
 
 ### Flying
  User | Title | Points 
@@ -10,16 +10,16 @@ Modified: 2018-05-07 02:56 PM
 ### Gate
  User | Title | Points 
 ---|---|:---:
- falconandy | [send comments to users](send_comments_to_users) | 3 
+ falconandy | [support for clarification requests](send_comments_to_users) | 3 
  falconandy | [regenerate overview](regenerate_overview) | 3 
+ falconandy | [decrease weeks for points graph](decrease_weeks_for_points_graph) | 1 
+ falconandy | [put some placeholders in the story](put_some_placeholders_in_the_story) | 1 
+ falconandy | [tag-stories](tag-stories) | 3 
 
 ### Hangar
  User | Title | Points 
 ---|---|:---:
- falconandy | [decrease weeks for points graph](decrease_weeks_for_points_graph) |  
- falconandy | [put some placeholders in the story](put_some_placeholders_in_the_story) |  
  falconandy | [support_attachments](support_attachments) |  
- falconandy | [tag-stories](tag-stories) |  
 
 ### Landed
  User | Title | Points 
