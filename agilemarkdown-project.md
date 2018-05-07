@@ -11,7 +11,6 @@ Modified: 2018-05-07 01:01 PM
 ### Gate
  User | Title | Points 
 ---|---|:---:
- falconandy | [tag-stories](tag-stories) |  
  falconandy | [regenerate overview](regenerate_overview) |  
 
 ### Hangar
@@ -22,6 +21,7 @@ Modified: 2018-05-07 01:01 PM
  falconandy | [there should be a file with users](there_should_be_a_file_with_users) |  
  falconandy | [support_attachments](support_attachments) |  
  falconandy | [send comments to users](send_comments_to_users) |  
+ falconandy | [tag-stories](tag-stories) |  
 
 ### Landed
  User | Title | Points 
