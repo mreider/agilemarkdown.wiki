@@ -1,6 +1,6 @@
 ### [agilemarkdown-project](agilemarkdown-project)  
 ```  
-1.1│                                                                                  
+4.4│                                                                                  
    │                                                                       •          
    │                                                                       •          
    │                                                                      • •         
@@ -25,5 +25,4 @@
 #### Flying  
  User | Title | Points   
 ---|---|:---:  
- falconandy | [prioritize_stories](prioritize_stories) | 3   
  falconandy | [pivotal-tracker-import](pivotal-tracker-import) |  

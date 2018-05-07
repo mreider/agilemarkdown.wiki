@@ -1,11 +1,10 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-07 01:01 PM  
+Modified: 2018-05-07 01:55 PM  
 
 ### Flying
  User | Title | Points 
 ---|---|:---:
- falconandy | [prioritize_stories](prioritize_stories) | 3 
  falconandy | [pivotal-tracker-import](pivotal-tracker-import) |  
 
 ### Gate
@@ -27,3 +26,4 @@ Modified: 2018-05-07 01:01 PM
  User | Title | Points 
 ---|---|:---:
  falconandy | [overview page needs unique names](overview_page_needs_unique_names) | 1 
+ falconandy | [prioritize_stories](prioritize_stories) | 3 
