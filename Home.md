@@ -25,5 +25,4 @@
 #### Flying  
  User | Title | Points   
 ---|---|:---:  
- falconandy | [pivotal-tracker-import](pivotal-tracker-import) | 2   
- falconandy | [regenerate overview](regenerate_overview) | 3 
+ falconandy | [pivotal-tracker-import](pivotal-tracker-import) | 2 
