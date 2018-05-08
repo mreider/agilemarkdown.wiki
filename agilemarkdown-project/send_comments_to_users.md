@@ -1,10 +1,10 @@
-Title: support for clarification requests
+Title: support for clarification requests  
 Created: 2018-05-03 03:32 PM  
-Modified: 2018-05-03 03:32 PM  
+Modified: 2018-05-08 09:18 PM  
 Author: mreider  
-Status: gate  
-Assigned: falconandy
-Estimate: 3
+Status: flying  
+Assigned: falconandy  
+Estimate: 3  
 
 # Support for clarification requests
 
