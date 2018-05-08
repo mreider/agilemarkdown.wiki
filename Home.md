@@ -22,7 +22,7 @@
     -11.0                                                                        0.0  
   
 ```  
-#### Flying  
+#### Doing  
  User | Title | Points   
 ---|---|:---:  
  falconandy | [pivotal-tracker-import](pivotal-tracker-import) | 2   

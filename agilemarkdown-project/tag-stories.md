@@ -2,7 +2,7 @@ Title: tag-stories
 Created: 2018-05-02 02:16 PM  
 Modified: 2018-05-07 01:01 PM  
 Author: mreider  
-Status: gate  
+Status: planned  
 Assigned: falconandy  
 Estimate: 3
 
@@ -19,7 +19,7 @@ Created: 2018-04-30 02:08 PM
 Modified: 2018-04-30 02:21 PM
 tags: this that the_other_thing
 Author: mreider
-Status: flying
+Status: doing
 Assigned: jimmy
 Estimate: 2
 

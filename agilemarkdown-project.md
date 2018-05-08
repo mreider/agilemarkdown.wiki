@@ -1,14 +1,14 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-08 09:18 PM  
+Modified: 2018-05-08 10:19 PM  
 
-### Flying
+### Doing
  User | Title | Points 
 ---|---|:---:
  falconandy | [pivotal-tracker-import](pivotal-tracker-import) | 2 
  falconandy | [support for clarification requests](send_comments_to_users) | 3 
 
-### Gate
+### Planned
  User | Title | Points 
 ---|---|:---:
  falconandy | [regenerate overview](regenerate_overview) | 3 
@@ -16,12 +16,12 @@ Modified: 2018-05-08 09:18 PM
  falconandy | [put some placeholders in the story](put_some_placeholders_in_the_story) | 1 
  falconandy | [tag-stories](tag-stories) | 3 
 
-### Hangar
+### Unplanned
  User | Title | Points 
 ---|---|:---:
  falconandy | [support_attachments](support_attachments) |  
 
-### Landed
+### Finished
  User | Title | Points 
 ---|---|:---:
  falconandy | [overview page needs unique names](overview_page_needs_unique_names) | 1 

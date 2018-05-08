@@ -2,7 +2,7 @@ Title: put some placeholders in the story
 Created: 2018-05-02 06:07 PM  
 Modified: 2018-05-02 06:07 PM  
 Author: mreider  
-Status: gate  
+Status: planned  
 Assigned:  falconandy
 Estimate: 1
 

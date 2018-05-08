@@ -2,7 +2,7 @@ Title: support for clarification requests
 Created: 2018-05-03 03:32 PM  
 Modified: 2018-05-08 09:18 PM  
 Author: mreider  
-Status: flying  
+Status: doing  
 Assigned: falconandy  
 Estimate: 3  
 
@@ -36,12 +36,12 @@ User |  Excerpt | Story |
 
 ## Stories
 
-### Flying
+### Doing
  User | Title | Points
 ---|---|:---:
  falconandy | [pivotal-tracker-import](pivotal-tracker-import) |  
 
-### Gate
+### Planned
  User | Title | Points
 ---|---|:---:
  falconandy | [regenerate overview](regenerate_overview) |  

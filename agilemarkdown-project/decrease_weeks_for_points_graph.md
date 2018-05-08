@@ -2,7 +2,7 @@ Title: decrease weeks for points graph
 Created: 2018-05-02 05:55 PM  
 Modified: 2018-05-02 05:55 PM  
 Author: mreider  
-Status: gate  
+Status: planned  
 Assigned: falconandy
 Estimate:  1
 

@@ -2,7 +2,7 @@ Title: pivotal-tracker-import
 Created: 2018-05-02 02:10 PM  
 Modified: 2018-05-07 10:08 PM  
 Author: mreider  
-Status: flying  
+Status: doing  
 Assigned: falconandy  
 Estimate: 2
 
@@ -18,7 +18,7 @@ Title-->Title
 
 Labels-->Tags
 
-Current State ---> Status -- parsed by: (accepted = landed) (delivered, finished, started = flying) (unstarted = gate) (unscheduled = hangar)
+Current State ---> Status -- parsed by: (accepted = finished) (delivered, finished, started = doing) (unstarted = planned) (unscheduled = unplanned)
 
 Owned by ---> assigned
 
