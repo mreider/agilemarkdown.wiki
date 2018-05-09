@@ -1,6 +1,11 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-08 03:35 PM  
+Modified: 2018-05-09 11:25 PM  
+
+### Clarifications
+ User | Excerpt | Story 
+---|---|---
+ mreider | Max size for the "Excerpt" column is 100. Is it fine? | [support for clarification requests](send_comments_to_users) 
 
 ### Doing
  User | Title | Points 
