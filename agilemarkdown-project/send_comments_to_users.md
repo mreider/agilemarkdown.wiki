@@ -2,7 +2,7 @@ Title: support for clarification requests
 Created: 2018-05-03 03:32 PM  
 Modified: 2018-05-08 09:18 PM  
 Author: mreider  
-Status: doing  
+Status: done  
 Assigned: falconandy  
 Estimate: 3  
 
@@ -59,6 +59,6 @@ This will take it off the clarifications section - it will nolonger appear there
 ## Comments
 
   @mreider Max size for the "Excerpt" column is 100. Is it fine?
-@falconandy Let's get rid of the excerpt column. Too wide. Just user and link. Can you also put an @sign before the user's name?
+@falconandy Looks good to me!
 
 ## Attachments

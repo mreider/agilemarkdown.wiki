@@ -1,17 +1,16 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-09 01:23 PM  
+Modified: 2018-05-09 01:24 PM  
 
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
- falconandy | Let's get rid of the excerpt column. Too wide. Just user and link. Can you also put an @sign before ... | [support for clarification requests](send_comments_to_users) 
+ falconandy | Looks good to me! | [support for clarification requests](send_comments_to_users) 
 
 ### Doing
  User | Title | Points 
 ---|---|:---:
  falconandy | [pivotal-tracker-import](pivotal-tracker-import) | 2 
- falconandy | [support for clarification requests](send_comments_to_users) | 3 
 
 ### Planned
  User | Title | Points 

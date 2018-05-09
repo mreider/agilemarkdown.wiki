@@ -25,5 +25,4 @@
 #### Doing  
  User | Title | Points   
 ---|---|:---:  
- falconandy | [pivotal-tracker-import](pivotal-tracker-import) | 2   
- falconandy | [support for clarification requests](send_comments_to_users) | 3 
+ falconandy | [pivotal-tracker-import](pivotal-tracker-import) | 2 
