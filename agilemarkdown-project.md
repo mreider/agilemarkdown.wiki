@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-09 01:24 PM  
+Modified: 2018-05-09 01:26 PM  
 
 ### Clarifications
  User | Excerpt | Story 
@@ -30,3 +30,4 @@ Modified: 2018-05-09 01:24 PM
 ---|---|:---:
  falconandy | [overview page needs unique names](overview_page_needs_unique_names) | 1 
  falconandy | [prioritize_stories](prioritize_stories) | 3 
+ falconandy | [support for clarification requests](send_comments_to_users) | 3 
