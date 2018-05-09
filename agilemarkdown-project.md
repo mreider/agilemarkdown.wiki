@@ -5,7 +5,6 @@ Modified: 2018-05-09 01:21 PM
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
- mreider | Max size for the "Excerpt" column is 100. Is it fine? | [support for clarification requests](send_comments_to_users) 
  falconandy | test | [support for clarification requests](send_comments_to_users) 
 
 ### Doing

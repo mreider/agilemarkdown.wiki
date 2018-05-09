@@ -58,7 +58,7 @@ This will take it off the clarifications section - it will nolonger appear there
 
 ## Comments
 
-@mreider Max size for the "Excerpt" column is 100. Is it fine?
+  @mreider Max size for the "Excerpt" column is 100. Is it fine?
 @falconandy test
 
 ## Attachments
