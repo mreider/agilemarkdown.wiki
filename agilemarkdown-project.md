@@ -1,10 +1,11 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-10 08:42 PM  
+Modified: 2018-05-10 11:13 AM  
 
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
+ falconandy | this is a new one for the planned list. | [make-things-generic.md](make-things-generic.md) 
 
 ### Doing
  User | Title | Points 
@@ -17,11 +18,11 @@ Modified: 2018-05-10 08:42 PM
  falconandy | [decrease weeks for points graph](decrease_weeks_for_points_graph) | 1 
  falconandy | [put some placeholders in the story](put_some_placeholders_in_the_story) | 1 
  falconandy | [tag-stories](tag-stories) | 3 
+ falconandy | [make-things-generic.md](make-things-generic.md) | 1 
 
 ### Unplanned
  User | Title | Points 
 ---|---|:---:
- falconandy | [support_attachments](support_attachments) |  
 
 ### Finished
  User | Title | Points 
