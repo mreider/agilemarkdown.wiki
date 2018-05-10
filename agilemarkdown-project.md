@@ -1,11 +1,10 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-10 11:13 AM  
+Modified: 2018-05-10 10:54 PM  
 
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
- falconandy | this is a new one for the planned list. | [make-things-generic.md](make-things-generic.md) 
 
 ### Doing
  User | Title | Points 
