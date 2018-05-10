@@ -5,6 +5,7 @@ Modified: 2018-05-10 02:30 PM
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
+ falconandy | let me know what you think of this bit. | [deploy wiki.js on google container engine to sync with a project on Github](deploy_wiki.js_on_google_container_engine_to_sync_with_a_project_on_Github) 
 
 ### Doing
  User | Title | Points 

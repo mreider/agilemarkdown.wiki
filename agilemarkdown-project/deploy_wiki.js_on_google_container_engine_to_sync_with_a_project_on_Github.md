@@ -23,3 +23,7 @@ It would be good to test an installation of this on Google Container Engine usin
 I am happy to provide these resources so you can deploy and test it.
 
 Our company uses Kubernetes, so if this is in a docker image, with the right settings, we can easily deploy it on our own infrastructure.
+
+## Comments
+
+@falconandy let me know what you think of this bit.
