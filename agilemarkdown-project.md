@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-10 01:55 PM  
+Modified: 2018-05-10 02:30 PM  
 
 ### Clarifications
  User | Excerpt | Story 
@@ -21,6 +21,7 @@ Modified: 2018-05-10 01:55 PM
  falconandy | [stories can be archived](stories_can_be_archived) | 3 
  falconandy | [tags have their own pages](tags_have_their_own_pages) | 3 
  falconandy | [outside users can add ideas](outside_users_can_add_ideas) | 3 
+ falconandy | [deploy wiki.js on google container engine to sync with a project on Github](deploy_wiki.js_on_google_container_engine_to_sync_with_a_project_on_Github) | 5 
 
 ### Unplanned
  User | Title | Points 
