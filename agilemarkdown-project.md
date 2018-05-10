@@ -5,7 +5,6 @@ Modified: 2018-05-10 01:03 PM
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
- falconandy | this is a new one for the planned list. | [make-things-generic.md](make-things-generic.md) 
 
 ### Doing
  User | Title | Points 
