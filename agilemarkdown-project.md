@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-10 01:08 PM  
+Modified: 2018-05-10 01:55 PM  
 
 ### Clarifications
  User | Excerpt | Story 
@@ -25,7 +25,6 @@ Modified: 2018-05-10 01:08 PM
 ### Unplanned
  User | Title | Points 
 ---|---|:---:
- falconandy | [support_attachments](support_attachments) |  
 
 ### Finished
  User | Title | Points 
