@@ -26,4 +26,8 @@ Our company uses Kubernetes, so if this is in a docker image, with the right set
 
 ## Comments
 
-@falconandy let me know what you think of this bit.
+  @falconandy let me know what you think of this bit.
+  
+@mreider I worked with Docker images and wrote a few custom Docker images. I deployed them to Heroku and to an AWS Ubuntu instance. 
+I never worked with neither Google Container Engine nor Kubernetes - but I think, it's not a problem. Just need a bit of time for learning.
+Also I never worked with wiki.js - I don't know what features it has. Not a problem too.
