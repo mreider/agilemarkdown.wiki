@@ -25,4 +25,5 @@
 #### Doing  
  User | Title | Points   
 ---|---|:---:  
- falconandy | [regenerate overview](regenerate_overview) | 3 
+ falconandy | [regenerate overview](regenerate_overview) | 3   
+ falconandy | [decrease weeks for points graph](decrease_weeks_for_points_graph) | 1 
