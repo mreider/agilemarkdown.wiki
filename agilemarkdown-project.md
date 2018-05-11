@@ -1,10 +1,11 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-11 08:50 PM  
+Modified: 2018-05-11 08:58 PM  
 
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
+ mreider | The width is decreased from 84 symbols to 60. | [decrease weeks for points graph](decrease_weeks_for_points_graph) 
  mreider | I worked with Docker images and wrote a few custom Docker images. I deployed them to Heroku and to a... | [deploy wiki.js on google container engine to sync with a project on Github](deploy_wiki.js_on_google_container_engine_to_sync_with_a_project_on_Github) 
 
 ### Doing
