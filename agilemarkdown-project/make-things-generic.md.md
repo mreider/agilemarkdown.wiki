@@ -1,10 +1,10 @@
 Title: make-things-generic.md  
 Created: 2018-05-10 11:07 AM  
-Modified: 2018-05-10 11:07 AM  
+Modified: 2018-05-11 09:26 PM  
 Author: Matt Reider  
-Status: planned  
-Assigned: falconandy
-Estimate: 1
+Status: doing  
+Assigned: falconandy  
+Estimate: 1  
 
 # Make things generic
 
