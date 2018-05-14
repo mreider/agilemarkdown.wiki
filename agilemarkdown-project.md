@@ -1,6 +1,36 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-08 03:35 PM  
+Modified: 2018-05-13 09:42 PM  
+
+```
+4.4│                                                        
+   │                                             •          
+   │                                             •          
+   │                                            • •         
+   │                                            • •         
+   │                                            • •         
+   P                                           •   •        
+   o                                           •   •        
+   i                                           •   •        
+   n                                          •    •        
+   t                                          •     •       
+   s                                          •     •       
+   │                                          •     •       
+   │                                         •       •      
+   │                                         •       •      
+   │                                         •       •      
+   │                                        •         •     
+   │•••••••••••••••••••••••••••••••••••••••••         ••••••
+0.0│------------------------Week----------------------------
+    -11.0                                                0.0
+
+```
+### Clarifications
+ User | Excerpt | Story 
+---|---|---
+ falconandy | it looks like you are still creating the 0-overview page, even though you have a new page. Also, you ... | [overview page needs unique names](overview_page_needs_unique_names) 
+ mreider | It seems you didn't rebuild the Go program. Is it right? Your suggestion about index page names is be... | [overview page needs unique names](overview_page_needs_unique_names) 
+ falconandy | - this works great. | [prioritize_stories](prioritize_stories) 
 
 ### Doing
  User | Title | Points 
