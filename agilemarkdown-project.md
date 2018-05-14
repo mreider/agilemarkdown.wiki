@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-13 09:44 PM  
+Modified: 2018-05-13 10:08 PM  
 
 ```
 7.7│                                                        
@@ -43,6 +43,7 @@ Modified: 2018-05-13 09:44 PM
  falconandy | [outside users can add ideas](outside-users-can-add-ideas) | 3 
  falconandy | [stories can be archived](stories-can-be-archived) | 3 
  falconandy | [tags have their own pages](tags-have-their-own-pages) | 3 
+ falconandy | [links-should-have-subdirectory](links-should-have-subdirectory) |  
 
 ### Unplanned
  User | Title | Points 
