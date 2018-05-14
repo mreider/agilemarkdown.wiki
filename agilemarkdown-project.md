@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-14 08:48 PM  
+Modified: 2018-05-14 08:51 PM  
 
 ```
 7.7│                                                        
@@ -37,11 +37,11 @@ Modified: 2018-05-14 08:48 PM
  falconandy | [put some placeholders in the story](put-some-placeholders-in-the-story) | 1 | 
  falconandy | [regenerate overview](regenerate-overview) | 3 | 
  falconandy | [tag-stories](tag-stories) | 5 | 
+ falconandy | [outside users can add ideas](outside-users-can-add-ideas) | 3 | 
 
 ### Planned
  User | Title | Points | Tags 
 ---|---|:---:|---
- falconandy | [outside users can add ideas](outside-users-can-add-ideas) | 3 | 
  falconandy | [stories can be archived](stories-can-be-archived) | 3 | 
  falconandy | [tags have their own pages](tags-have-their-own-pages) | 3 | 
  falconandy | [links-should-have-subdirectory](links-should-have-subdirectory) |  | 

@@ -1,10 +1,10 @@
 Title: outside users can add ideas  
 Created: 2018-05-10 11:14 AM  
-Modified: 2018-05-10 11:14 AM  
+Modified: 2018-05-14 08:51 PM  
 Author: Matt Reider  
-Status: planned  
-Assigned: falconandy
-Estimate: 3
+Status: doing  
+Assigned: falconandy  
+Estimate: 3  
 
 # Outside users can add ideas
 
