@@ -2,7 +2,7 @@ Title: support for clarification requests
 Created: 2018-05-03 03:32 PM  
 Modified: 2018-05-08 09:18 PM  
 Author: mreider  
-Status: doing  
+Status: finished  
 Assigned: falconandy  
 Estimate: 3  
 
@@ -57,5 +57,8 @@ To close out a comment, you can just put a tab or a space in front of the userna
 This will take it off the clarifications section - it will nolonger appear there.
 
 ## Comments
+
+  @mreider Max size for the "Excerpt" column is 100. Is it fine?
+  @falconandy Looks good to me!
 
 ## Attachments

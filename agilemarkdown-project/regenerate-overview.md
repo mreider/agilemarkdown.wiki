@@ -1,10 +1,10 @@
 Title: regenerate overview  
 Created: 2018-05-02 10:26 AM  
-Modified: 2018-05-02 11:40 AM  
+Modified: 2018-05-10 08:41 PM  
 Author: mreider  
-Status: planned  
+Status: doing  
 Assigned: falconandy  
-Estimate: 3
+Estimate: 3  
 
 # Smart automerge
 

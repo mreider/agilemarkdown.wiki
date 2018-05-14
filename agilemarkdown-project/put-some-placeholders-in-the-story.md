@@ -1,10 +1,10 @@
 Title: put some placeholders in the story  
 Created: 2018-05-02 06:07 PM  
-Modified: 2018-05-02 06:07 PM  
+Modified: 2018-05-11 08:59 PM  
 Author: mreider  
-Status: planned  
-Assigned:  falconandy
-Estimate: 1
+Status: doing  
+Assigned: falconandy  
+Estimate: 1  
 
 # Put some placeholders in the story
 
@@ -24,5 +24,7 @@ We could follow the same patterns that you can see here, in this story.
   - Attachments
 
 ## Comments
+
+@mreider Ready for testing
 
 ## Attachments
