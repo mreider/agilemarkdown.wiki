@@ -1,6 +1,6 @@
 Title: agilemarkdown-project  
 Created: 2018-05-02 10:25 AM  
-Modified: 2018-05-13 09:42 PM  
+Modified: 2018-05-13 09:44 PM  
 
 ```
 7.7│                                                        
@@ -28,7 +28,6 @@ Modified: 2018-05-13 09:42 PM
 ### Clarifications
  User | Excerpt | Story 
 ---|---|---
- mreider | The width is decreased from 84 symbols to 60. | [decrease weeks for points graph](decrease-weeks-for-points-graph) 
  mreider | Ready for testing | [put some placeholders in the story](put-some-placeholders-in-the-story) 
 
 ### Doing
